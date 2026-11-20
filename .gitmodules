@@ -8,6 +8,6 @@
 [submodule "metaboData"]
 	path = metaboData
 	url = https://github.com/aberHRML/metaboData
-[submodule "metabolyseR"]
-	path = metabolyseR
-	url = https://github.com/aberHRML/metabolyseR
+[submodule "pretreateR"]
+	path = pretreateR
+	url = https://github.com/aberHRML/pretreateR
